@@ -11,6 +11,7 @@ Two kinds of users:
 
 - [[User Stories]] - the numbered story map, linked to the GitHub issues
 - [[Decisions]] - decisions that hold across all specs
+- [[Architecture]] - the arc42 architecture documentation (12 sections)
 - Specs:
   - [[Spec 001 - Add multiple-choice question|Spec-001-add-multiple-choice-question]]
   - [[Spec 002 - Add open number-series question|Spec-002-add-open-number-series-question]]
