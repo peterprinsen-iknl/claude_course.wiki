@@ -38,6 +38,7 @@ Story numbers are stable identifiers shared with the specs (`US-005` is always s
 | 016 | As an examiner, I can see whether a candidate passed, with the pass mark fixed at 80%. | [[006\|Spec-006-scoring-and-results]] | [#15](https://github.com/peterprinsen-iknl/claude_course/issues/15) |
 | 017 | As a candidate, I can see my final result once the examiner has finished grading. | [[006\|Spec-006-scoring-and-results]] | [#16](https://github.com/peterprinsen-iknl/claude_course/issues/16) |
 | 021 | As an examiner, I can see at a glance which questions the candidate answered correctly, because they are highlighted in light green. | [[009\|Spec-009-highlight-correct-answers]] | [#21](https://github.com/peterprinsen-iknl/claude_course/issues/21) |
+| 022 | As an examiner, I can see at a glance which questions the candidate answered incorrectly, because they are highlighted in red. (not implemented yet) | [[010\|Spec-010-highlight-incorrect-answers]] | [#22](https://github.com/peterprinsen-iknl/claude_course/issues/22) |
 
 ## Manage examiner access
 

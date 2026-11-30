@@ -22,5 +22,6 @@ Two kinds of users:
   - [[Spec 007 - Examiner login and accounts|Spec-007-examiner-login-and-accounts]]
   - [[Spec 008 - Add true/false question|Spec-008-add-true-false-question]]
   - [[Spec 009 - Highlight correctly answered questions|Spec-009-highlight-correct-answers]]
+  - [[Spec 010 - Highlight incorrectly answered questions (planned)|Spec-010-highlight-incorrect-answers]]
 
 The specs in this wiki are copies of `docs/specs/` in the repository. If they differ, the repository is the source of truth.
