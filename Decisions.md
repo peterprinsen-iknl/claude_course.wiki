@@ -12,5 +12,6 @@ Decisions that hold across the specs.
 - **Question edits** apply to exams started afterwards; answers keep the question version they were given. Deleted questions cannot be restored.
 - **Examiner accounts**: created by an administrator, who is an examiner with extra rights. The first administrator is created at setup. There is no password reset and no promotion to administrator.
 - **Removed from scope**: tagging questions by TCRR chapter (story 004) and setting an exam window or expiry per candidate (story 006).
-- **Unanswered open question** scores 0 points (implementation decision, to be confirmed: spec 006 open question 3).
+- **Unanswered open question** scores 4 minus the number of its correct entries (every entry counts as missing), never below 0.
+- **Default questions**: a new database starts with the 101 imported IWF 2026 questions; deleted questions are not brought back on a later start. Examiners can edit or delete them like any other question.
 - **Question source**: the question bank was filled with the IWF Technical Officials' Examination 2026 and its official answer key (101 of 110 questions). The 9 that need free-text or table answers are not imported; see issue #20.
