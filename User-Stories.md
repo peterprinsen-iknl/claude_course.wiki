@@ -2,13 +2,6 @@
 
 Story numbers are stable identifiers shared with the specs (`US-005` is always story 005). Stories 004 and 006 were removed, so the numbering has gaps.
 
-## Manage examiner access
-
-| #   | Story | Spec | Issue |
-| --- | ----- | ---- | ----- |
-| 018 | As an examiner, I can log in with my email and password, and log out again. | [[007\|Spec-007-examiner-login-and-accounts]] | [#17](https://github.com/peterprinsen-iknl/claude_course/issues/17) |
-| 019 | As an administrator, I can add and remove examiner accounts, so only people I choose have access. | [[007\|Spec-007-examiner-login-and-accounts]] | [#18](https://github.com/peterprinsen-iknl/claude_course/issues/18) |
-
 ## Manage the question bank
 
 | #   | Story | Spec | Issue |
@@ -43,3 +36,10 @@ Story numbers are stable identifiers shared with the specs (`US-005` is always s
 | 015 | As an examiner, I can see an overview of all candidates' scores, with filter, sort and CSV export. | [[006\|Spec-006-scoring-and-results]] | [#14](https://github.com/peterprinsen-iknl/claude_course/issues/14) |
 | 016 | As an examiner, I can see whether a candidate passed, with the pass mark fixed at 80%. | [[006\|Spec-006-scoring-and-results]] | [#15](https://github.com/peterprinsen-iknl/claude_course/issues/15) |
 | 017 | As a candidate, I can see my final result once the examiner has finished grading. | [[006\|Spec-006-scoring-and-results]] | [#16](https://github.com/peterprinsen-iknl/claude_course/issues/16) |
+
+## Manage examiner access
+
+| #   | Story | Spec | Issue |
+| --- | ----- | ---- | ----- |
+| 018 | As an examiner, I can log in with my email and password, and log out again. | [[007\|Spec-007-examiner-login-and-accounts]] | [#17](https://github.com/peterprinsen-iknl/claude_course/issues/17) |
+| 019 | As an administrator, I can add and remove examiner accounts, so only people I choose have access. | [[007\|Spec-007-examiner-login-and-accounts]] | [#18](https://github.com/peterprinsen-iknl/claude_course/issues/18) |
