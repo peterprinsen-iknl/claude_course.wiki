@@ -11,3 +11,4 @@ Decisions that hold across the specs.
 - **Question edits** apply to exams started afterwards; answers keep the question version they were given. Deleted questions cannot be restored.
 - **Examiner accounts**: created by an administrator, who is an examiner with extra rights. The first administrator is created at setup. There is no password reset and no promotion to administrator.
 - **Removed from scope**: tagging questions by TCRR chapter (story 004) and setting an exam window or expiry per candidate (story 006).
+- **Unanswered open question** scores 0 points (implementation decision, to be confirmed: spec 006 open question 3).
