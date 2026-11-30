@@ -8,6 +8,7 @@ Story numbers are stable identifiers shared with the specs (`US-005` is always s
 | --- | ----- | ---- | ----- |
 | 001 | As an examiner, I can add a multiple-choice question with one correct answer. | [[001\|Spec-001-add-multiple-choice-question]] | [#2](https://github.com/peterprinsen-iknl/claude_course/issues/2) |
 | 002 | As an examiner, I can add an open question together with a model answer. | [[002\|Spec-002-add-open-number-series-question]] | [#3](https://github.com/peterprinsen-iknl/claude_course/issues/3) |
+| 020 | As an examiner, I can add a true/false question with the correct answer. | [[008\|Spec-008-add-true-false-question]] | [#19](https://github.com/peterprinsen-iknl/claude_course/issues/19) |
 | 003 | As an examiner, I can edit and delete questions. | [[003\|Spec-003-edit-and-delete-questions]] | [#4](https://github.com/peterprinsen-iknl/claude_course/issues/4) |
 
 ## Manage candidate access
@@ -22,7 +23,7 @@ Story numbers are stable identifiers shared with the specs (`US-005` is always s
 | #   | Story | Spec | Issue |
 | --- | ----- | ---- | ----- |
 | 008 | As a candidate, I can open my link and read the exam instructions before starting. | [[005\|Spec-005-take-the-exam]] | [#7](https://github.com/peterprinsen-iknl/claude_course/issues/7) |
-| 009 | As a candidate, I can answer multiple-choice and open questions, without a time limit. | [[005\|Spec-005-take-the-exam]] | [#8](https://github.com/peterprinsen-iknl/claude_course/issues/8) |
+| 009 | As a candidate, I can answer multiple-choice, true/false and open questions, without a time limit. | [[005\|Spec-005-take-the-exam]] | [#8](https://github.com/peterprinsen-iknl/claude_course/issues/8) |
 | 010 | As a candidate, my answers are autosaved so I can resume after losing connection. | [[005\|Spec-005-take-the-exam]] | [#9](https://github.com/peterprinsen-iknl/claude_course/issues/9) |
 | 011 | As a candidate, I can submit my exam and see a confirmation. | [[005\|Spec-005-take-the-exam]] | [#10](https://github.com/peterprinsen-iknl/claude_course/issues/10) |
 
@@ -30,7 +31,7 @@ Story numbers are stable identifiers shared with the specs (`US-005` is always s
 
 | #   | Story | Spec | Issue |
 | --- | ----- | ---- | ----- |
-| 012 | As an examiner, multiple-choice answers are graded automatically. | [[006\|Spec-006-scoring-and-results]] | [#11](https://github.com/peterprinsen-iknl/claude_course/issues/11) |
+| 012 | As an examiner, multiple-choice and true/false answers are graded automatically. | [[006\|Spec-006-scoring-and-results]] | [#11](https://github.com/peterprinsen-iknl/claude_course/issues/11) |
 | 013 | As an examiner, open number-series answers are scored automatically against the correct series. | [[006\|Spec-006-scoring-and-results]] | [#12](https://github.com/peterprinsen-iknl/claude_course/issues/12) |
 | 014 | As an examiner, I can override any score and add a note explaining why. | [[006\|Spec-006-scoring-and-results]] | [#13](https://github.com/peterprinsen-iknl/claude_course/issues/13) |
 | 015 | As an examiner, I can see an overview of all candidates' scores, with filter, sort and CSV export. | [[006\|Spec-006-scoring-and-results]] | [#14](https://github.com/peterprinsen-iknl/claude_course/issues/14) |
