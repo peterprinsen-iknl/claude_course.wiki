@@ -17,6 +17,6 @@ This documentation follows the [arc42](https://arc42.org) template for architect
 11. [Risks and Technical Debt](Architecture-11-risks-and-technical-debt)
 12. [Glossary](Architecture-12-glossary)
 
-Last updated: 2026-11-30, from commit 4392e19
+Last updated: 2026-11-30, from commit c32d6f0
 
 The pages in this wiki are copies of `docs/architecture/` in the repository. If they differ, the repository is the source of truth.
